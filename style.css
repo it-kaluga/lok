@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(61, 61, 167);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.countdown-container {
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0 , 0, 0.2);
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    max-width: 500px;
+}
+
+.countdown {
+    font-size: 3.5rem;
+    font-weight: bold;
+    text-shadow: cornsilk;
+}
+
+#days {
+    background: burlywood;
+    color: #333;
+    padding: 0 20px;
+    border-radius: 12px;
+    display: inline-block;
+    min-width: 80px;
+    box-shadow: brown;
+}
+
+@media (max-width: 480px) {
+    .countdown-container {
+        padding: 20px;
+
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+    .countdown {
+        font-size: 2.5rem;
+    }
+}
+
+img{
+    width: 100%;
+}
